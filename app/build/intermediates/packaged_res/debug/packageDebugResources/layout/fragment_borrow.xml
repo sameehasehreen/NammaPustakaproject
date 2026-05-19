@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- fragment_borrow.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/colorBackground">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📖 Issue / Return Books"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorPrimary"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:id="@+id/tvScannedBook"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Scan a book QR code below"
+        android:textSize="15sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnScanIssue"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="📷 Scan QR — Issue Book"
+        android:layout_marginBottom="12dp"
+        style="@style/Widget.MaterialComponents.Button" />
+
+    <Button
+        android:id="@+id/btnScanReturn"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="📷 Scan QR — Return Book"
+        android:layout_marginBottom="24dp"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="@color/available_green"
+        android:padding="12dp"
+        android:background="#E8F5E9"
+        android:visibility="gone" />
+</LinearLayout>

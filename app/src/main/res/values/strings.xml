@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ನಮ್ಮ ಪುಸ್ತಕ</string>
+    <string name="app_name_en">Namma Pustaka</string>
+    <string name="login">Login</string>
+    <string name="catalog">Catalog</string>
+    <string name="borrow">Issue/Return</string>
+    <string name="overdue">Overdue</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="search_hint">Search by title or author…</string>
+    <string name="scan_qr">Scan QR</string>
+    <string name="get_kannada_summary">ಕನ್ನಡ ಸಾರಾಂಶ ಪಡೆಯಿರಿ</string>
+    <string name="reserve">Reserve Book</string>
+    <string name="add_book">Add Book</string>
+    <string name="save">Save</string>
+    <string name="no_overdue">✓ No overdue books today!</string>
+</resources>

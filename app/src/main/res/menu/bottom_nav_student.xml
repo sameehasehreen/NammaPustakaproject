@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_catalog"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Catalog" />
+    <item android:id="@+id/nav_my_books"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="My Books" />
+    <item android:id="@+id/nav_leaderboard"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Leaders" />
+</menu>

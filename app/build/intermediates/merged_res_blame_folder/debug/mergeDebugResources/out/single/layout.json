@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/item_book_grid.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/item_book_grid.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/activity_student_list.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/activity_student_list.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/activity_book_detail.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/activity_book_detail.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/activity_login.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/activity_qr_scan.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/activity_qr_scan.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/fragment_dashboard.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/activity_main.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/activity_add_book.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/activity_add_book.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/item_my_book.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/item_my_book.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/fragment_borrow.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/fragment_borrow.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/fragment_leaderboard.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/fragment_leaderboard.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/fragment_overdue.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/fragment_overdue.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/item_leaderboard.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/item_leaderboard.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/activity_review.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/activity_review.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/fragment_catalog.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/fragment_catalog.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/activity_add_student.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/activity_add_student.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/item_review.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/item_review.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/item_overdue.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/item_overdue.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/fragment_my_books.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/fragment_my_books.xml"
+    },
+    {
+        "merged": "com.nammapustaka.app-mergeDebugResources-48:/layout/item_student.xml",
+        "source": "com.nammapustaka.app-main-51:/layout/item_student.xml"
+    }
+]
